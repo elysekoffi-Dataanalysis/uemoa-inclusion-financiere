@@ -1,0 +1,27 @@
+"economycode";"niveau";"n";"n_avec_compte";"n_sans_compte";"pct_pondere"
+BEN;"1-Primaire ou moins";567;238;329;40.4
+BEN;"2-Secondaire";374;231;143;56.9
+BEN;"3-Supérieur";59;50;9;85.3
+BFA;"1-Primaire ou moins";672;247;425;38.0
+BFA;"2-Secondaire";319;211;108;66.7
+BFA;"3-Supérieur";9;8;1;89.9
+CIV;"1-Primaire ou moins";567;278;289;44.8
+CIV;"2-Secondaire";406;302;104;71.0
+CIV;"3-Supérieur";25;23;2;91.1
+CIV;Manquant;2;2;0;100.0
+MLI;"1-Primaire ou moins";636;298;338;42.1
+MLI;"2-Secondaire";323;233;90;72.4
+MLI;"3-Supérieur";40;34;6;85.7
+MLI;Manquant;3;1;2;3.5
+NER;"1-Primaire ou moins";790;49;741;4.9
+NER;"2-Secondaire";207;44;163;19.5
+NER;"3-Supérieur";1;1;0;100.0
+NER;Manquant;2;0;2;0.0
+SEN;"1-Primaire ou moins";463;283;180;63.0
+SEN;"2-Secondaire";485;395;90;76.4
+SEN;"3-Supérieur";51;48;3;95.6
+SEN;Manquant;1;0;1;0.0
+TGO;"1-Primaire ou moins";334;139;195;38.2
+TGO;"2-Secondaire";597;366;231;61.1
+TGO;"3-Supérieur";67;54;13;83.1
+TGO;Manquant;2;1;1;65.8

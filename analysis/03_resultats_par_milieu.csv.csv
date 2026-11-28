@@ -1,0 +1,15 @@
+"economycode";"milieu";"n";"n_avec_compte";"n_sans_compte";"pct_pondere"
+BEN;Rural;640;318;322;44.3
+BEN;Urbain;360;201;159;46.1
+BFA;Rural;760;321;439;39.9
+BFA;Urbain;240;145;95;60.1
+CIV;Rural;660;366;294;47.5
+CIV;Urbain;340;239;101;64.9
+MLI;Rural;708;379;329;45.2
+MLI;Urbain;294;187;107;58.2
+NER;Rural;790;69;721;5.9
+NER;Urbain;210;25;185;4.4
+SEN;Rural;490;324;166;61.8
+SEN;Urbain;510;402;108;72.5
+TGO;Rural;640;340;300;46.2
+TGO;Urbain;360;220;140;51.2
