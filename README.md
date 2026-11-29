@@ -23,6 +23,8 @@ Qui a un compte Mobile Money dans les pays de l'UEMOA, et qui en est exclu
 - Les groupes de moins de 50 personnes ne sont pas commentés
 - Signification des colonnes : voir docs/dictionnaire_variables.md
 
+## Premiers résultats (descriptifs)
+
 ### Par pays
 
 | Pays | Personnes interrogées | Avec compte | Sans compte | % avec compte Mobile Money (pondéré) |
