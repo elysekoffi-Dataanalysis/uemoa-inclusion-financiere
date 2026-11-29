@@ -89,4 +89,4 @@ Un OR inférieur à 1 signifie des chances plus faibles que le groupe de référ
 - docs : dictionnaire des variables, journal de modifications
 
 ## Statut
-Analyse descriptive terminée ; régression logistique à venir.
+Analyse descriptive et régression logistique terminées.
