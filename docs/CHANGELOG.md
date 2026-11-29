@@ -14,3 +14,5 @@
 ## 29 novembre 2026
 - Ré-export des 5 tableaux de résultats avec la virgule comme séparateur, pour un affichage en tableau sur GitHub
 - Ajout des tableaux de résultats (pays, sexe) au README
+- Régression logistique pondérée par pays (R) : sexe, milieu, éducation (2 niveaux), âge
+- Publication du script R et des odds ratios (analysis/)
