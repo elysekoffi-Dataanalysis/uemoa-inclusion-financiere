@@ -27,6 +27,13 @@ réf. WLD_2024_FINDEX_v02_M. Population : adultes de 15 ans et plus.
 | pct_pondere | % avec un compte Mobile Money, pondéré par wgt : valeur à retenir |
 | sexe, milieu, niveau, tranche_age | Groupe étudié dans les fichiers 02 à 05 |
 | fiabilite | Fichier 05 : "effectif faible" si le groupe compte moins de 50 personnes. "ok" ne garantit pas la précision |
+## Colonnes du fichier 06_regression_odds_ratios.csv
+| Colonne | Signification |
+|---|---|
+| pays | Pays (code ISO) |
+| n | Personnes utilisées dans le modèle (éducation renseignée) |
+| OR_femme, femme_bas, femme_haut | Odds ratio des femmes par rapport aux hommes, et bornes de l'intervalle à 95 % |
+| OR_rural, rural_bas, rural_haut | Odds ratio du milieu rural par rapport au milieu urbain, et bornes de l'intervalle à 95 % |
 
 ## Notes
 - Les pourcentages sont pondérés, pays par pays.
