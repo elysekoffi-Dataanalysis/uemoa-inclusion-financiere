@@ -10,3 +10,7 @@
 - Premiers résultats : % de Mobile Money par pays, sexe, milieu, éducation et tranche d'âge (pondérés)
 - Publication du script SQL et des résultats agrégés dans analysis/
 - Ajout du dictionnaire des variables dans docs/
+
+## 29 novembre 2026
+- Ré-export des 5 tableaux de résultats avec la virgule comme séparateur, pour un affichage en tableau sur GitHub
+- Ajout des tableaux de résultats (pays, sexe) au README
