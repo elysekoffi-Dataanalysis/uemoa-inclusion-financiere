@@ -23,18 +23,31 @@ Qui a un compte Mobile Money dans les pays de l'UEMOA, et qui en est exclu
 - Les groupes de moins de 50 personnes ne sont pas commentés
 - Signification des colonnes : voir docs/dictionnaire_variables.md
 
-## Premiers résultats (descriptifs)
-Part des adultes avec un compte Mobile Money (pondérée) :
-Sénégal 66,9 % ; Côte d'Ivoire 53,4 % ; Mali 48,4 % ; Togo 48,0 % ;
-Bénin 44,9 % ; Burkina Faso 44,2 % ; Niger 5,7 %.
+### Par pays
 
-- Dans les 7 pays, la part est plus faible chez les femmes que chez les hommes
-  (écart de 3,9 points au Niger à 26,3 points au Togo).
-- Elle est plus élevée en milieu urbain dans 6 pays sur 7 (écart faible au Bénin,
-  inversé au Niger).
-- Elle augmente avec le niveau d'éducation dans les 7 pays, mais les effectifs du
-  niveau supérieur sont très faibles dans plusieurs pays.
+| Pays | Personnes interrogées | Avec compte | Sans compte | % avec compte Mobile Money (pondéré) |
+|---|---|---|---|---|
+| Sénégal | 1 000 | 726 | 274 | 66,9 |
+| Côte d'Ivoire | 1 000 | 605 | 395 | 53,4 |
+| Mali | 1 002 | 566 | 436 | 48,4 |
+| Togo | 1 000 | 560 | 440 | 48,0 |
+| Bénin | 1 000 | 519 | 481 | 44,9 |
+| Burkina Faso | 1 000 | 466 | 534 | 44,2 |
+| Niger | 1 000 | 94 | 906 | 5,7 |
 
+### Par sexe (% pondéré)
+
+| Pays | Femmes | Hommes | Écart (points) |
+|---|---|---|---|
+| Togo | 35,1 | 61,4 | 26,3 |
+| Mali | 40,7 | 56,3 | 15,6 |
+| Burkina Faso | 38,0 | 51,1 | 13,1 |
+| Bénin | 40,1 | 50,3 | 10,2 |
+| Côte d'Ivoire | 48,9 | 57,7 | 8,8 |
+| Sénégal | 62,7 | 71,5 | 8,8 |
+| Niger | 3,8 | 7,7 | 3,9 |
+
+Détail complet (milieu, éducation, âge) : voir le dossier analysis/.
 ## Limites
 - Résultats descriptifs : ils ne montrent pas de relation de cause à effet.
 - Environ 1 000 personnes par pays : les écarts de quelques points ne sont pas fiables.
