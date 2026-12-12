@@ -1,6 +1,6 @@
 # Inclusion financière et Mobile Money en UEMOA : note de synthèse
 
-Dec 12, 2026 · @OUSSOU KOFFI Elysé
+12 décembre 2026 · Oussou Koffi Elysé
 
 ## Contexte et question
 
