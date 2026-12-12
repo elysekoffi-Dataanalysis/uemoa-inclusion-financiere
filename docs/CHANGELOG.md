@@ -16,3 +16,6 @@
 - Ajout des tableaux de résultats (pays, sexe) au README
 - Régression logistique pondérée par pays (R) : sexe, milieu, éducation (2 niveaux), âge
 - Publication du script R et des odds ratios (analysis/)
+
+## 12 décembre 2026
+- Ajout de la note de synthèse dans docs/
