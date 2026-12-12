@@ -4,6 +4,8 @@
 Qui a un compte Mobile Money dans les pays de l'UEMOA, et qui en est exclu
 (selon le sexe, le milieu de résidence, l'éducation et l'âge) ?
 
+Note de synthèse : [docs/note_de_synthese.md](docs/note_de_synthese.md)
+
 ## Données
 - Source : Global Findex 2025 (données collectées en 2024), microdonnées, Banque mondiale
 - Population : adultes de 15 ans et plus, environ 1 000 personnes interrogées par pays
